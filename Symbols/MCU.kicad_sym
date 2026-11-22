@@ -2632,7 +2632,7 @@
 			(pin passive line
 				(at 29.21 -5.08 180)
 				(length 5.08)
-				(name "GPIO3_1"
+				(name "GP3.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2650,7 +2650,7 @@
 			(pin passive line
 				(at 29.21 -2.54 180)
 				(length 5.08)
-				(name "GPIO3_0"
+				(name "GP3.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2668,7 +2668,7 @@
 			(pin passive line
 				(at 29.21 -7.62 180)
 				(length 5.08)
-				(name "GPIO3_2"
+				(name "GP3.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2686,7 +2686,7 @@
 			(pin passive line
 				(at 29.21 -15.24 180)
 				(length 5.08)
-				(name "GPIO3_5"
+				(name "GP3.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2704,7 +2704,7 @@
 			(pin passive line
 				(at 29.21 -12.7 180)
 				(length 5.08)
-				(name "GPIO3_4"
+				(name "GP3.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2722,7 +2722,7 @@
 			(pin passive line
 				(at 29.21 -10.16 180)
 				(length 5.08)
-				(name "GPIO3_3"
+				(name "GP3.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2740,7 +2740,7 @@
 			(pin passive line
 				(at 29.21 10.16 180)
 				(length 5.08)
-				(name "GPIO2_4"
+				(name "GP2.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2758,7 +2758,7 @@
 			(pin passive line
 				(at 29.21 12.7 180)
 				(length 5.08)
-				(name "GPIO2_3"
+				(name "GP2.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2776,7 +2776,7 @@
 			(pin passive line
 				(at 29.21 5.08 180)
 				(length 5.08)
-				(name "GPIO2_6"
+				(name "GP2.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2794,7 +2794,7 @@
 			(pin passive line
 				(at 29.21 7.62 180)
 				(length 5.08)
-				(name "GPIO2_5"
+				(name "GP2.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2812,7 +2812,7 @@
 			(pin passive line
 				(at 29.21 15.24 180)
 				(length 5.08)
-				(name "GPIO2_2"
+				(name "GP2.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2830,7 +2830,7 @@
 			(pin passive line
 				(at -29.21 -20.32 0)
 				(length 5.08)
-				(name "GPIO1_7"
+				(name "GP1.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2848,7 +2848,7 @@
 			(pin passive line
 				(at 29.21 2.54 180)
 				(length 5.08)
-				(name "GPIO2_7"
+				(name "GP2.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2866,7 +2866,7 @@
 			(pin passive line
 				(at -29.21 -10.16 0)
 				(length 5.08)
-				(name "GPIO1_3"
+				(name "GP1.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2884,7 +2884,7 @@
 			(pin passive line
 				(at 29.21 17.78 180)
 				(length 5.08)
-				(name "GPIO2_1"
+				(name "GP2.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2902,7 +2902,7 @@
 			(pin passive line
 				(at 29.21 20.32 180)
 				(length 5.08)
-				(name "GPIO2_0"
+				(name "GP2.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2920,7 +2920,7 @@
 			(pin passive line
 				(at 29.21 -20.32 180)
 				(length 5.08)
-				(name "GPIO3_7"
+				(name "GP3.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2938,7 +2938,7 @@
 			(pin passive line
 				(at -29.21 -7.62 0)
 				(length 5.08)
-				(name "GPIO1_2"
+				(name "GP1.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2956,7 +2956,7 @@
 			(pin passive line
 				(at -29.21 -15.24 0)
 				(length 5.08)
-				(name "GPIO1_5"
+				(name "GP1.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2974,7 +2974,7 @@
 			(pin passive line
 				(at -29.21 -17.78 0)
 				(length 5.08)
-				(name "GPIO1_6"
+				(name "GP1.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2992,7 +2992,7 @@
 			(pin passive line
 				(at -29.21 -5.08 0)
 				(length 5.08)
-				(name "GPIO1_1"
+				(name "GP1.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3010,7 +3010,7 @@
 			(pin passive line
 				(at -29.21 -12.7 0)
 				(length 5.08)
-				(name "GPIO1_4"
+				(name "GP1.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3028,7 +3028,7 @@
 			(pin passive line
 				(at -29.21 7.62 0)
 				(length 5.08)
-				(name "GPIO0_5"
+				(name "GP0.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3046,7 +3046,7 @@
 			(pin passive line
 				(at -29.21 5.08 0)
 				(length 5.08)
-				(name "GPIO0_6"
+				(name "GP0.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3064,7 +3064,7 @@
 			(pin passive line
 				(at -29.21 10.16 0)
 				(length 5.08)
-				(name "GPIO0_4"
+				(name "GP0.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3082,7 +3082,7 @@
 			(pin passive line
 				(at -29.21 12.7 0)
 				(length 5.08)
-				(name "GPIO0_3"
+				(name "GP0.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3100,7 +3100,7 @@
 			(pin passive line
 				(at -29.21 15.24 0)
 				(length 5.08)
-				(name "GPIO0_2"
+				(name "GP0.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3118,7 +3118,7 @@
 			(pin passive line
 				(at -29.21 17.78 0)
 				(length 5.08)
-				(name "GPIO0_1"
+				(name "GP0.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3136,7 +3136,7 @@
 			(pin passive line
 				(at -29.21 -2.54 0)
 				(length 5.08)
-				(name "GPIO1_0"
+				(name "GP1.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3154,7 +3154,7 @@
 			(pin passive line
 				(at -29.21 2.54 0)
 				(length 5.08)
-				(name "GPIO0_7"
+				(name "GP0.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3172,7 +3172,7 @@
 			(pin passive line
 				(at -29.21 20.32 0)
 				(length 5.08)
-				(name "GPIO0_0"
+				(name "GP0.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3190,7 +3190,7 @@
 			(pin passive line
 				(at 29.21 -17.78 180)
 				(length 5.08)
-				(name "GPIO3_6"
+				(name "GP3.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3223,7 +3223,7 @@
 			(pin passive line
 				(at 27.94 -8.89 180)
 				(length 5.08)
-				(name "GPIO7_3"
+				(name "GP7.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3241,7 +3241,7 @@
 			(pin passive line
 				(at 27.94 21.59 180)
 				(length 5.08)
-				(name "GPIO6_7"
+				(name "GP6.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3259,7 +3259,7 @@
 			(pin passive line
 				(at 27.94 8.89 180)
 				(length 5.08)
-				(name "GPIO6_2"
+				(name "GP6.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3277,7 +3277,7 @@
 			(pin passive line
 				(at 27.94 3.81 180)
 				(length 5.08)
-				(name "GPIO6_0"
+				(name "GP6.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3295,7 +3295,7 @@
 			(pin passive line
 				(at -30.48 -1.27 0)
 				(length 5.08)
-				(name "GPIO5_0"
+				(name "GP5.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3313,7 +3313,7 @@
 			(pin passive line
 				(at -30.48 6.35 0)
 				(length 5.08)
-				(name "GPIO4_6"
+				(name "GP4.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3331,7 +3331,7 @@
 			(pin passive line
 				(at -30.48 8.89 0)
 				(length 5.08)
-				(name "GPIO4_5"
+				(name "GP4.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3349,7 +3349,7 @@
 			(pin passive line
 				(at 27.94 -3.81 180)
 				(length 5.08)
-				(name "GPIO7_1"
+				(name "GP7.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3367,7 +3367,7 @@
 			(pin passive line
 				(at 27.94 -1.27 180)
 				(length 5.08)
-				(name "GPIO7_0"
+				(name "GP7.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3385,7 +3385,7 @@
 			(pin passive line
 				(at 27.94 11.43 180)
 				(length 5.08)
-				(name "GPIO6_3"
+				(name "GP6.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3403,7 +3403,7 @@
 			(pin passive line
 				(at -30.48 -19.05 0)
 				(length 5.08)
-				(name "GPIO5_7"
+				(name "GP5.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3421,7 +3421,7 @@
 			(pin passive line
 				(at -30.48 -16.51 0)
 				(length 5.08)
-				(name "GPIO5_6"
+				(name "GP5.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3439,7 +3439,7 @@
 			(pin passive line
 				(at -30.48 -8.89 0)
 				(length 5.08)
-				(name "GPIO5_3"
+				(name "GP5.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3457,7 +3457,7 @@
 			(pin passive line
 				(at -30.48 -3.81 0)
 				(length 5.08)
-				(name "GPIO5_1"
+				(name "GP5.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3475,7 +3475,7 @@
 			(pin passive line
 				(at -30.48 3.81 0)
 				(length 5.08)
-				(name "GPIO4_7"
+				(name "GP4.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3493,7 +3493,7 @@
 			(pin passive line
 				(at -30.48 11.43 0)
 				(length 5.08)
-				(name "GPIO4_4"
+				(name "GP4.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3511,7 +3511,7 @@
 			(pin passive line
 				(at -30.48 13.97 0)
 				(length 5.08)
-				(name "GPIO4_3"
+				(name "GP4.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3529,7 +3529,7 @@
 			(pin passive line
 				(at -30.48 19.05 0)
 				(length 5.08)
-				(name "GPIO4_1"
+				(name "GP4.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3547,7 +3547,7 @@
 			(pin passive line
 				(at -30.48 16.51 0)
 				(length 5.08)
-				(name "GPIO4_2"
+				(name "GP4.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3565,7 +3565,7 @@
 			(pin passive line
 				(at 27.94 -6.35 180)
 				(length 5.08)
-				(name "GPIO7_2"
+				(name "GP7.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3583,7 +3583,7 @@
 			(pin passive line
 				(at 27.94 19.05 180)
 				(length 5.08)
-				(name "GPIO6_6"
+				(name "GP6.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3601,7 +3601,7 @@
 			(pin passive line
 				(at 27.94 16.51 180)
 				(length 5.08)
-				(name "GPIO6_5"
+				(name "GP6.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3619,7 +3619,7 @@
 			(pin passive line
 				(at 27.94 13.97 180)
 				(length 5.08)
-				(name "GPIO6_4"
+				(name "GP6.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3637,7 +3637,7 @@
 			(pin passive line
 				(at 27.94 6.35 180)
 				(length 5.08)
-				(name "GPIO6_1"
+				(name "GP6.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3655,7 +3655,7 @@
 			(pin passive line
 				(at -30.48 -13.97 0)
 				(length 5.08)
-				(name "GPIO5_5"
+				(name "GP5.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3673,7 +3673,7 @@
 			(pin passive line
 				(at -30.48 -11.43 0)
 				(length 5.08)
-				(name "GPIO5_4"
+				(name "GP5.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3691,7 +3691,7 @@
 			(pin passive line
 				(at -30.48 -6.35 0)
 				(length 5.08)
-				(name "GPIO5_2"
+				(name "GP5.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3709,7 +3709,7 @@
 			(pin passive line
 				(at -30.48 21.59 0)
 				(length 5.08)
-				(name "GPIO4_0"
+				(name "GP4.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3727,7 +3727,7 @@
 			(pin passive line
 				(at 27.94 -11.43 180)
 				(length 5.08)
-				(name "GPIO7_4"
+				(name "GP7.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3745,7 +3745,7 @@
 			(pin passive line
 				(at 27.94 -13.97 180)
 				(length 5.08)
-				(name "GPIO7_5"
+				(name "GP7.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3763,7 +3763,7 @@
 			(pin passive line
 				(at 27.94 -19.05 180)
 				(length 5.08)
-				(name "GPIO7_7"
+				(name "GP7.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3781,7 +3781,7 @@
 			(pin passive line
 				(at 27.94 -16.51 180)
 				(length 5.08)
-				(name "GPIO7_6"
+				(name "GP7.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3814,7 +3814,7 @@
 			(pin passive line
 				(at -29.21 12.7 0)
 				(length 5.08)
-				(name "GPIO8_3"
+				(name "GP8.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3832,7 +3832,7 @@
 			(pin passive line
 				(at -29.21 10.16 0)
 				(length 5.08)
-				(name "GPIO8_4"
+				(name "GP8.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3850,7 +3850,7 @@
 			(pin passive line
 				(at -29.21 20.32 0)
 				(length 5.08)
-				(name "GPIO8_0"
+				(name "GP8.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3868,7 +3868,7 @@
 			(pin passive line
 				(at -29.21 17.78 0)
 				(length 5.08)
-				(name "GPIO8_1"
+				(name "GP8.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3886,7 +3886,7 @@
 			(pin passive line
 				(at -29.21 15.24 0)
 				(length 5.08)
-				(name "GPIO8_2"
+				(name "GP8.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3904,7 +3904,7 @@
 			(pin passive line
 				(at -29.21 -7.62 0)
 				(length 5.08)
-				(name "GPIO9_2"
+				(name "GP9.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3922,7 +3922,7 @@
 			(pin passive line
 				(at -29.21 7.62 0)
 				(length 5.08)
-				(name "GPIO8_5"
+				(name "GP8.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3940,7 +3940,7 @@
 			(pin passive line
 				(at -29.21 -10.16 0)
 				(length 5.08)
-				(name "GPIO9_3"
+				(name "GP9.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3958,7 +3958,7 @@
 			(pin passive line
 				(at -29.21 2.54 0)
 				(length 5.08)
-				(name "GPIO8_7"
+				(name "GP8.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3976,7 +3976,7 @@
 			(pin passive line
 				(at -29.21 5.08 0)
 				(length 5.08)
-				(name "GPIO8_6"
+				(name "GP8.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3994,7 +3994,7 @@
 			(pin passive line
 				(at -29.21 -12.7 0)
 				(length 5.08)
-				(name "GPIO9_4"
+				(name "GP9.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4012,7 +4012,7 @@
 			(pin passive line
 				(at 29.21 -15.24 180)
 				(length 5.08)
-				(name "GPIO11__5"
+				(name "GP11.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4030,7 +4030,7 @@
 			(pin passive line
 				(at -29.21 -5.08 0)
 				(length 5.08)
-				(name "GPIO9_1"
+				(name "GP9.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4048,7 +4048,7 @@
 			(pin passive line
 				(at -29.21 -2.54 0)
 				(length 5.08)
-				(name "GPIO9_0"
+				(name "GP9.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4066,7 +4066,7 @@
 			(pin passive line
 				(at -29.21 -17.78 0)
 				(length 5.08)
-				(name "GPIO9_6"
+				(name "GP9.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4084,7 +4084,7 @@
 			(pin passive line
 				(at 29.21 -12.7 180)
 				(length 5.08)
-				(name "GPIO11__4"
+				(name "GP11.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4102,7 +4102,7 @@
 			(pin passive line
 				(at -29.21 -15.24 0)
 				(length 5.08)
-				(name "GPIO9_5"
+				(name "GP9.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4120,7 +4120,7 @@
 			(pin passive line
 				(at -29.21 -20.32 0)
 				(length 5.08)
-				(name "GPIO9_7"
+				(name "GP9.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4138,7 +4138,7 @@
 			(pin passive line
 				(at 29.21 -20.32 180)
 				(length 5.08)
-				(name "GPIO11__7"
+				(name "GP11.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4156,7 +4156,7 @@
 			(pin passive line
 				(at 29.21 17.78 180)
 				(length 5.08)
-				(name "GPIO10__1"
+				(name "GP10.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4174,7 +4174,7 @@
 			(pin passive line
 				(at 29.21 20.32 180)
 				(length 5.08)
-				(name "GPIO10__0"
+				(name "GP10.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4192,7 +4192,7 @@
 			(pin passive line
 				(at 29.21 10.16 180)
 				(length 5.08)
-				(name "GPIO10__4"
+				(name "GP10.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4210,7 +4210,7 @@
 			(pin passive line
 				(at 29.21 15.24 180)
 				(length 5.08)
-				(name "GPIO10__2"
+				(name "GP10.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4228,7 +4228,7 @@
 			(pin passive line
 				(at 29.21 12.7 180)
 				(length 5.08)
-				(name "GPIO10__3"
+				(name "GP10.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4246,7 +4246,7 @@
 			(pin passive line
 				(at 29.21 7.62 180)
 				(length 5.08)
-				(name "GPIO10__5"
+				(name "GP10.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4264,7 +4264,7 @@
 			(pin passive line
 				(at 29.21 2.54 180)
 				(length 5.08)
-				(name "GPIO10__7"
+				(name "GP10.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4282,7 +4282,7 @@
 			(pin passive line
 				(at 29.21 -2.54 180)
 				(length 5.08)
-				(name "GPIO11__0"
+				(name "GP11.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4300,7 +4300,7 @@
 			(pin passive line
 				(at 29.21 5.08 180)
 				(length 5.08)
-				(name "GPIO10__6"
+				(name "GP10.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4318,7 +4318,7 @@
 			(pin passive line
 				(at 29.21 -5.08 180)
 				(length 5.08)
-				(name "GPIO11__1"
+				(name "GP11.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4336,7 +4336,7 @@
 			(pin passive line
 				(at 29.21 -7.62 180)
 				(length 5.08)
-				(name "GPIO11__2"
+				(name "GP11.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4354,7 +4354,7 @@
 			(pin passive line
 				(at 29.21 -10.16 180)
 				(length 5.08)
-				(name "GPIO11__3"
+				(name "GP11.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4372,7 +4372,7 @@
 			(pin passive line
 				(at 29.21 -17.78 180)
 				(length 5.08)
-				(name "GPIO11__6"
+				(name "GP11.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4405,7 +4405,7 @@
 			(pin passive line
 				(at -29.21 7.62 0)
 				(length 5.08)
-				(name "GPIO12__5"
+				(name "GP12.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4423,7 +4423,7 @@
 			(pin passive line
 				(at -29.21 -20.32 0)
 				(length 5.08)
-				(name "GPIO13__7"
+				(name "GP13.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4441,7 +4441,7 @@
 			(pin passive line
 				(at -29.21 -15.24 0)
 				(length 5.08)
-				(name "GPIO13__5"
+				(name "GP13.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4459,7 +4459,7 @@
 			(pin passive line
 				(at 29.21 20.32 180)
 				(length 5.08)
-				(name "GPIO14__0"
+				(name "GP14.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4477,7 +4477,7 @@
 			(pin passive line
 				(at -29.21 -17.78 0)
 				(length 5.08)
-				(name "GPIO13__6"
+				(name "GP13.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4495,7 +4495,7 @@
 			(pin passive line
 				(at -29.21 2.54 0)
 				(length 5.08)
-				(name "GPIO12__7"
+				(name "GP12.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4513,7 +4513,7 @@
 			(pin passive line
 				(at -29.21 12.7 0)
 				(length 5.08)
-				(name "GPIO12__3"
+				(name "GP12.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4531,7 +4531,7 @@
 			(pin passive line
 				(at -29.21 5.08 0)
 				(length 5.08)
-				(name "GPIO12__6"
+				(name "GP12.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4549,7 +4549,7 @@
 			(pin passive line
 				(at -29.21 -10.16 0)
 				(length 5.08)
-				(name "GPIO13__3"
+				(name "GP13.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4567,7 +4567,7 @@
 			(pin passive line
 				(at -29.21 -12.7 0)
 				(length 5.08)
-				(name "GPIO13__4"
+				(name "GP13.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4585,7 +4585,7 @@
 			(pin passive line
 				(at -29.21 15.24 0)
 				(length 5.08)
-				(name "GPIO12__2"
+				(name "GP12.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4603,7 +4603,7 @@
 			(pin passive line
 				(at -29.21 17.78 0)
 				(length 5.08)
-				(name "GPIO12__1"
+				(name "GP12.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4621,7 +4621,7 @@
 			(pin passive line
 				(at -29.21 10.16 0)
 				(length 5.08)
-				(name "GPIO12__4"
+				(name "GP12.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4639,7 +4639,7 @@
 			(pin passive line
 				(at -29.21 -7.62 0)
 				(length 5.08)
-				(name "GPIO13__2"
+				(name "GP13.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4657,7 +4657,7 @@
 			(pin passive line
 				(at -29.21 20.32 0)
 				(length 5.08)
-				(name "GPIO12__0"
+				(name "GP12.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4675,7 +4675,7 @@
 			(pin passive line
 				(at 29.21 15.24 180)
 				(length 5.08)
-				(name "GPIO14__2"
+				(name "GP14.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4693,7 +4693,7 @@
 			(pin passive line
 				(at -29.21 -5.08 0)
 				(length 5.08)
-				(name "GPIO13__1"
+				(name "GP13.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4711,7 +4711,7 @@
 			(pin passive line
 				(at -29.21 -2.54 0)
 				(length 5.08)
-				(name "GPIO13__0"
+				(name "GP13.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4729,7 +4729,7 @@
 			(pin passive line
 				(at 29.21 17.78 180)
 				(length 5.08)
-				(name "GPIO14__1"
+				(name "GP14.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4747,7 +4747,7 @@
 			(pin passive line
 				(at 29.21 5.08 180)
 				(length 5.08)
-				(name "GPIO14__6"
+				(name "GP14.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4765,7 +4765,7 @@
 			(pin passive line
 				(at 29.21 7.62 180)
 				(length 5.08)
-				(name "GPIO14_5"
+				(name "GP14.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4783,7 +4783,7 @@
 			(pin passive line
 				(at 29.21 2.54 180)
 				(length 5.08)
-				(name "GPIO14__7"
+				(name "GP14.7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4801,7 +4801,7 @@
 			(pin passive line
 				(at 29.21 12.7 180)
 				(length 5.08)
-				(name "GPIO14__3"
+				(name "GP14.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4819,7 +4819,7 @@
 			(pin passive line
 				(at 29.21 10.16 180)
 				(length 5.08)
-				(name "GPIO14__4"
+				(name "GP14.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4837,7 +4837,7 @@
 			(pin passive line
 				(at 29.21 -7.62 180)
 				(length 5.08)
-				(name "GPIOV_2"
+				(name "GPV.2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4855,7 +4855,7 @@
 			(pin passive line
 				(at 29.21 -10.16 180)
 				(length 5.08)
-				(name "GPIOV_3"
+				(name "GPV.3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4873,7 +4873,7 @@
 			(pin passive line
 				(at 29.21 -2.54 180)
 				(length 5.08)
-				(name "GPIOV_0"
+				(name "GPV.0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4891,7 +4891,7 @@
 			(pin passive line
 				(at 29.21 -12.7 180)
 				(length 5.08)
-				(name "GPIOV_4"
+				(name "GPV.4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4909,7 +4909,7 @@
 			(pin passive line
 				(at 29.21 -17.78 180)
 				(length 5.08)
-				(name "GPIOV_6"
+				(name "GPV.6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4927,7 +4927,7 @@
 			(pin passive line
 				(at 29.21 -5.08 180)
 				(length 5.08)
-				(name "GPIOV_1"
+				(name "GPV.1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4945,7 +4945,7 @@
 			(pin passive line
 				(at 29.21 -15.24 180)
 				(length 5.08)
-				(name "GPIOV_5"
+				(name "GPV.5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4963,7 +4963,7 @@
 			(pin passive line
 				(at 29.21 -20.32 180)
 				(length 5.08)
-				(name "GPIOV_7"
+				(name "GPV.7"
 					(effects
 						(font
 							(size 1.27 1.27)
